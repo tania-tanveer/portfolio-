@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" fill="none">
+  <rect width="400" height="250" rx="12" fill="#ec4899"/>
+  <path d="M120 140h60v-40h-60zM180 140h60v-40h-60zM240 140h60v-40h-60z" fill="#fff" opacity="0.9"/>
+  <path d="M150 120l20 30 40-50" stroke="#fff" stroke-width="3" fill="none"/>
+  <path d="M120 190h160v-20H120z" fill="#fff" opacity="0.3"/>
+  <text x="200" y="230" font-family="Arial" font-size="14" fill="#fff" text-anchor="middle">Perfume E-commerce</text>
+</svg>

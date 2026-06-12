@@ -1,0 +1,13 @@
+Tania Tanveer
+Full-Stack Developer | React Developer | WordPress Developer | 
+
+Email: madnitanveer270@gmail.com
+Portfolio: https://example.com
+LinkedIn: https://linkedin.com
+GitHub: https://github.com/tania-tanveer
+
+Summary:
+Developer focused on premium web experiences, performant React applications, WordPress solutions, and practical AI automation.
+
+Core Skills:
+React, Vite, Tailwind CSS, JavaScript, Node.js, Express, MongoDB, Firebase, Supabase, WordPress, OpenAI API, Chatbot UX.

@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  cursor: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  overflow-x: hidden;
+  background: #09070f;
+  color: #f8f7ff;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+body.light {
+  background: #f8f5ff;
+  color: #17131f;
+}
+
+::selection {
+  background: rgba(192, 132, 252, 0.45);
+}
+
+@layer components {
+  .section {
+    @apply relative mx-auto w-full max-w-7xl px-5 py-20 sm:px-8 lg:px-10;
+  }
+
+  .glass {
+    @apply border border-white/10 bg-white/[0.07] shadow-soft backdrop-blur-2xl dark:border-white/10 dark:bg-white/[0.07];
+  }
+
+  .light .glass {
+    @apply border-violet-200/70 bg-white/70;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-white via-purple-200 to-fuchsia-300 bg-clip-text text-transparent;
+  }
+
+  .light .gradient-text {
+    @apply from-slate-950 via-violet-700 to-fuchsia-600;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-violet-600 to-fuchsia-500 px-6 py-3 text-sm font-bold text-white shadow-glow transition duration-300 hover:-translate-y-1 hover:shadow-violet-500/50;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/10 px-6 py-3 text-sm font-bold text-white transition duration-300 hover:-translate-y-1 hover:border-fuchsia-300/50 hover:bg-white/15;
+  }
+
+  .light .btn-secondary {
+    @apply border-violet-200 bg-white/80 text-slate-900;
+  }
+
+  .icon-button {
+    @apply grid h-11 w-11 place-items-center rounded-full border border-white/10 bg-white/10 text-white transition hover:-translate-y-1 hover:border-fuchsia-300/60 hover:bg-fuchsia-500/20;
+  }
+
+  .light .icon-button {
+    @apply border-violet-200 bg-white/75 text-violet-900;
+  }
+}
+
+.custom-cursor {
+  pointer-events: none;
+  position: fixed;
+  z-index: 9999;
+  height: 18px;
+  width: 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(216, 180, 254, 0.95);
+  background: rgba(168, 85, 247, 0.24);
+  transform: translate(-50%, -50%);
+  transition: width 160ms ease, height 160ms ease, background 160ms ease;
+}
+
+.cursor-hover {
+  height: 42px;
+  width: 42px;
+  background: rgba(217, 70, 239, 0.18);
+}
+
+@media (pointer: coarse) {
+  * {
+    cursor: auto;
+  }
+
+  .custom-cursor {
+    display: none;
+  }
+}
+
+.light .text-white\/70 {
+  color: rgba(30, 24, 42, 0.72);
+}
+
+.light .text-white\/60 {
+  color: rgba(30, 24, 42, 0.62);
+}
+
+.light .text-white\/80 {
+  color: rgba(30, 24, 42, 0.82);
+}

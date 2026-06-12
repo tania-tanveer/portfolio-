@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#09070f"/>
+      <stop offset=".55" stop-color="#2e1065"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <circle cx="940" cy="110" r="190" fill="#8b5cf6" opacity=".3"/>
+  <circle cx="220" cy="520" r="210" fill="#c084fc" opacity=".18"/>
+  <text x="92" y="260" fill="#fff" font-family="Arial, sans-serif" font-size="72" font-weight="700">Tania Tanveer</text>
+  <text x="96" y="346" fill="#d8b4fe" font-family="Arial, sans-serif" font-size="38">React Developer / WordPress / AI Chatbots</text>
+  <rect x="96" y="408" width="260" height="64" rx="32" fill="#a855f7"/>
+  <text x="132" y="451" fill="#fff" font-family="Arial, sans-serif" font-size="26" font-weight="700">View Portfolio</text>
+</svg>
